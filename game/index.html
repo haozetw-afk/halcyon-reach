@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halcyon Reach — Polar Archipelago Air Service</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="800" aria-label="Halcyon Reach flight game canvas"></canvas>
+  <div id="touch-controls" aria-hidden="true">
+    <button data-key="ArrowLeft" type="button">◀ bank</button>
+    <button data-key="ArrowRight" type="button">bank ▶</button>
+    <button data-key="ArrowUp" type="button">▲ climb</button>
+    <button data-key="ArrowDown" type="button">▼ descend</button>
+    <button data-key="KeyW" type="button">throttle +</button>
+    <button data-key="KeyS" type="button">throttle −</button>
+  </div>
+  <p id="fallback">Halcyon Reach needs JavaScript and a desktop browser. Fly with W/S throttle, arrow keys or A/D to bank and pitch, F flaps, G gear, C camera, M map, P pause.</p>
+</main>
+<script type="module" src="src/game-main.js"></script>
+</body>
+</html>

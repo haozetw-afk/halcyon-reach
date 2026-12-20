@@ -1,0 +1,16 @@
+/* Halcyon Reach shell: one full-bleed canvas, letterboxed on any desktop window. */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #071018; overflow: hidden; }
+body { font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; color: #eaf4ff; }
+#stage { position: fixed; inset: 0; display: grid; place-items: center;
+  background: radial-gradient(120% 90% at 50% 0%, #12314a 0%, #071018 62%); }
+#sky { width: min(100vw, calc(100vh * 1.6)); height: min(100vh, calc(100vw / 1.6));
+  display: block; box-shadow: 0 24px 80px rgba(0,0,0,.55); background: #0b2236; }
+#fallback { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%);
+  margin: 0; padding: 6px 14px; border-radius: 999px; font-size: 13px; letter-spacing: .02em;
+  background: rgba(4,16,26,.55); color: rgba(234,244,255,.82); pointer-events: none; white-space: nowrap; }
+#touch-controls { position: absolute; inset: auto 12px 44px 12px; display: none;
+  justify-content: space-between; gap: 8px; pointer-events: none; }
+#touch-controls button { pointer-events: auto; border: 1px solid rgba(255,255,255,.35);
+  background: rgba(6,24,38,.62); color: #eaf4ff; border-radius: 12px; padding: 12px 14px; font-size: 15px; }
+@media (pointer: coarse) { #touch-controls { display: flex; } #fallback { display: none; } }
